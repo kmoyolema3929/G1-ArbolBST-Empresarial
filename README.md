@@ -85,7 +85,21 @@ Implementar un Arbol Binario de Busqueda (BST) en C++ para organizar empleados d
 ```bash
 git clone https://github.com/kmoyolema3929/G1-ArbolBST-Empresarial
 ```
+#### Pasos para clonar
 
+```bash
+ 1. Navegar a la carpeta donde quieres guardar el proyecto
+cd Documentos/Proyectos
+
+ 2. Clonar el repositorio
+git clone https://github.com/kmoyolema3929/G1-ArbolBST-Empresarial.git
+
+ 3. Entrar a la carpeta del proyecto
+cd G1-ArbolBST-Empresarial
+
+ 4. Verificar que se clono correctamente
+ls
+```
 **Descargar como ZIP:**
 - Entrar al repositorio en GitHub
 - Hacer clic en el boton verde "Code"
@@ -130,6 +144,7 @@ arbol.exe
 ## Requisitos tecnicos
 
 - Compilador: g++ (MinGW en Windows, GCC en Linux/Mac)
+- Tener Git instalado en tu computadora
 - IDE recomendado: Visual Studio Code
 - Sistema operativo: Windows, Linux o Mac
 - Conocimientos previos: Estructura de datos, Arboles BST, C++ basico
