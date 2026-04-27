@@ -9,7 +9,7 @@
 Implementar un Arbol Binario de Busqueda (BST) en C++ para organizar empleados de una empresa utilizando un codigo numerico como clave, permitiendo inserciones, busquedas y recorridos eficientes.
 
 ## Integrante
-- Nombre: [Tu Nombre Completo]
+- Nombre: Katherine Lissette Moyolema Criollo
 
 ## Funcionalidades
 | Funcionalidad | Estado |
@@ -55,8 +55,91 @@ Implementar un Arbol Binario de Busqueda (BST) en C++ para organizar empleados d
 | Nivel | Distancia desde la raiz | Raiz nivel 0, hijos nivel 1 |
 | Altura | Maximo numero de niveles | Altura = 3 |
 
+## Estructura del proyecto
+
+- `Grupo1/`
+  - `src/`
+    - `ArbolBST.cpp`
+    - `ArbolBST.h`
+    - `Empleado.h`
+    - `Nodo.cpp`
+    - `Nodo.h`
+    - `main.cpp`
+  - `Capturas/`
+    - `Captura1_menu.PNG`
+    - `Captura2_busqueda.PNG`
+    - `Captura2_insersion.PNG`
+    - `Captura3_raiz.PNG`
+    - `Captura4_inorden.PNG`
+    - `Captura5_preorden.PNG`
+    - `Captura6_postorden.PNG`
+    - `Captura7_altura.PNG`
+    - `Captura8_hojas.PNG`
+  - `README.md`
+
 ## Como compilar y ejecutar
 
-### Compilar:
+### 1. Descargar o clonar el repositorio
+
+**Clonar con Git:**
+```bash
+git clone https://github.com/kmoyolema3929/G1-ArbolBST-Empresarial
+```
+
+**Descargar como ZIP:**
+- Entrar al repositorio en GitHub
+- Hacer clic en el boton verde "Code"
+- Seleccionar "Download ZIP"
+- Extraer el archivo ZIP en una carpeta
+
+### 2. Ejecutar en Visual Studio Code
+
+**Paso 1:** Abrir Visual Studio Code
+
+**Paso 2:** Abrir la carpeta del proyecto
+- Ir a "Archivo" -> "Abrir carpeta"
+- Seleccionar la carpeta donde descargaste o clonaste el repositorio
+
+**Paso 3:** Instalar la extension de C++ (si no la tienes)
+- Ir a extensiones (Ctrl + Shift + X)
+- Buscar "C/C++" de Microsoft
+- Hacer clic en "Instalar"
+
+**Paso 4:** Abrir la terminal integrada
+- Presionar `Ctrl + Ñ` o `Ctrl + J`
+- O ir a "Terminal" -> "Nueva terminal"
+
+**Paso 5:** Compilar el programa
+
+En la terminal, escribir:
 ```bash
 g++ src/Nodo.cpp src/ArbolBST.cpp src/main.cpp -o arbol
+```
+
+**Paso 6:** Ejecutar el programa
+
+En Linux / Mac:
+```bash
+./arbol
+```
+
+En Windows:
+```bash
+arbol.exe
+```
+## Requisitos tecnicos
+
+- Compilador: g++ (MinGW en Windows, GCC en Linux/Mac)
+- IDE recomendado: Visual Studio Code
+- Sistema operativo: Windows, Linux o Mac
+- Conocimientos previos: Estructura de datos, Arboles BST, C++ basico
+  
+## Conclusion
+El Arbol Binario de Busqueda (BST) permite:
+- Organizar jerarquicamente a los empleados
+- Busquedas eficientes en tiempo O(log n)
+- Recorridos ordenados automaticos (inorden)
+- Identificar facilmente nodos raiz, internos y hojas
+
+## Repositorio
+[GitHub - Proyecto Arbol BST Empresarial](https://github.com/kmoyolema3929/G1-ArbolBST-Empresarial)
